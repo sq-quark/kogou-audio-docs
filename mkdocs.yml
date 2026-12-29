@@ -1,0 +1,13 @@
+site_name: kogou 音乐播放器实用笔记
+site_description: 数字音频与音乐播放器实践笔记，覆盖安装设置、无损音质、均衡器与故障排查
+site_author: kogou
+site_url: https://kogou-audio-docs.readthedocs.io/
+theme:
+  name: readthedocs
+  navigation_depth: 3
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - 音量忽大忽小排查: index.md
